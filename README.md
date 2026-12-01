@@ -65,6 +65,7 @@ SmokeControl은 질병관리청 지역사회건강조사와 공공데이터를 �
 ## 발표자료 PPT
 
 ## 시연 동영상 (YouTube)
+https://www.youtube.com/watch?v=HYzsw5jMtNc
 
 ## 팀원 소개
 
@@ -74,31 +75,7 @@ SmokeControl은 질병관리청 지역사회건강조사와 공공데이터를 �
 | 이진혁 | 조원 | 공동기획 및 개발(담배소매점 입지 평가 부분) |
 | 최승주 | 조원 | 공동기획 및 개발(지역별 흡연율 분석 및 AI) |
 
-## 배포 및 로컬 실행
+## 배포 
 
 [Streamlit Community Cloud 배포 앱](https://smokecontrol-c7vvhqyjutjgh4cch2sqt5.streamlit.app/)
 
-저장소 루트에서 가상환경을 만들고 의존성을 설치합니다. 지도와 상세 분석에 필요한 가공 결과를 저장소에 포함했으므로, 화면을 둘러보려면 원본 데이터 가공을 다시 실행할 필요가 없습니다.
-
-```powershell
-python -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-python -m streamlit run app.py
-```
-
-AI 추천을 사용하려면 로컬의 `.streamlit/secrets.toml` 또는 Streamlit Community Cloud의 Secrets에 `OPENAI_API_KEY`를 설정합니다. `OPENAI_MODEL`은 선택 사항입니다.
-
-원본 자료를 확보해 통계 또는 행정경계를 갱신할 때는 아래 순서로 실행합니다. 원본 파일 목록과 출처는 위 데이터 표와 [데이터 출처 및 검증 기록](DATA_SOURCES.txt)에서 확인할 수 있습니다.
-
-```bash
-python scripts/import_official_data.py
-python scripts/validate_data.py
-python scripts/build_smoking_analysis.py
-```
-
-메인 앱과 입지 평가 모듈의 테스트를 실행하는 명령입니다.
-
-```bash
-python -m pytest -q tests tobacco_location_official_csv/tests
-```
