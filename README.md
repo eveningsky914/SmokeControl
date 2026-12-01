@@ -6,6 +6,11 @@ SmokeControl은 질병관리청 지역사회건강조사와 공공데이터를 �
 
 [SmokeControl 실행하기 · Streamlit Community Cloud](https://smokecontrol-c7vvhqyjutjgh4cch2sqt5.streamlit.app/)
 
+## 프로젝트 자료
+
+- [프로젝트 계획서 (DOCX)](docs/SmokeControl_프로젝트_계획서.docx)
+- [발표자료 (PPTX)](docs/SmokeControl.pptx)
+
 ## 주제
 
 **공공데이터로 살펴본 전국 지역별 흡연 격차와 금연정책 검토**
